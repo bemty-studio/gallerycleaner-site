@@ -1,6 +1,6 @@
 # gallerycleaner-site
 
-Public pages for **Clear-Lee** (code name GalleryCleaner) by Bemty Studio, served with GitHub
+Public pages for **MuchRoom** (code name GalleryCleaner) by Bemty Studio, served with GitHub
 Pages (Settings → Pages → Deploy from a branch → `main`, `/ (root)`).
 
 | Page | Purpose |
